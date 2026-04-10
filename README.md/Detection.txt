@@ -1,1 +1,21 @@
-Real-time Object Detection using SSD MobileNet v3
+ Object Detection using SSD MobileNet V3
+
+This project implements a high-performance, real-time object detection system using the SSD (Single Shot MultiBox Detector) MobileNet V3 model and OpenCV.
+
+ Requirements
+To run this project, you need Python installed on your system along with the following library:
+pip install opencv-python
+
+ Model Configuration
+- Model Architecture: SSD MobileNet V3 Large (COCO 2020)
+- Framework: OpenCV DNN Module
+- Configuration: ssd_mobilenet_v3_large_coco_2020_01_14.pbtxt
+- Weights: frozen_inference_graph.pb
+
+ How to Run
+1. Clone this repository or download the files.
+2. Ensure your labels.txt, .pb, and .pbtxt files are in the same directory.
+3. Open separateFINALDetection.ipynb in VS Code or Jupyter Notebook.
+4. Run all cells.
+5. A window will pop up showing the webcam feed with bounding boxes.
+6. To Exit: Press the 'q' key on your keyboard while the video window is active.
